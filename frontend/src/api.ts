@@ -5,6 +5,7 @@ import type {
   ProgramSummary,
   Rule,
   StudentProfile,
+  TransferStats,
 } from './types'
 
 const TOKEN_KEY = 'gdufe_transfer_token'
@@ -41,17 +42,16 @@ export const api = {
     request<Program>(`/api/demo/programs/${encodeURIComponent(major)}?grade=${grade}`),
   rules: () => request<Rule[]>('/api/rules'),
 
-  transferStats: () => request<{
-    title: string; year: number; note: string
-    records: { seq: number; from_major: string; to_major: string; category: string; choice: string; gpa: number }[]
-    summary: Record<string, { count: number; min: number; p25: number; median: number; p75: number; max: number }>
-  }>('/api/transfer-stats'),
+  transferStats: () => request<TransferStats>('/api/transfer-stats'),
 
   gpaEstimate: (gpa: number, targetMajors: string[]) =>
-    request<{ gpa: number; note: string; items: GpaEstimate[] }>('/api/gpa-estimate', {
-      method: 'POST',
-      body: JSON.stringify({ gpa, target_majors: targetMajors }),
-    }),
+    request<{ gpa: number; years: number[]; current: number; note: string; items: GpaEstimate[] }>(
+      '/api/gpa-estimate',
+      {
+        method: 'POST',
+        body: JSON.stringify({ gpa, target_majors: targetMajors }),
+      },
+    ),
 
   captcha: (captchaId?: string) =>
     request<{ captcha_id: string; image: string }>('/api/auth/captcha', {

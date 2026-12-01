@@ -10,11 +10,19 @@ import type {
   ProgramSummary,
   Rule,
   StudentProfile,
+  TransferStats,
 } from './types'
 import './index.css'
 
 type Tab = 'overview' | 'missing' | 'substitution' | 'ranking' | 'gpa' | 'source'
 const PROFILE_KEY = 'gdufe_transfer_profile'
+
+// Union of the majors that appear in any published transfer list.
+const transferMajors = (stats: TransferStats): string[] =>
+  Array.from(new Set(Object.values(stats.datasets).flatMap((data) => Object.keys(data.summary))))
+
+const totalCount = (data?: { summary: Record<string, { count: number }> }): number =>
+  data ? Object.values(data.summary).reduce((sum, item) => sum + item.count, 0) : 0
 
 // Strip any leftover HTML markup / entities that may slip through scraping.
 const cleanName = (value: string): string =>
@@ -114,10 +122,7 @@ export default function App() {
   const [targetMajors, setTargetMajors] = useState<string[]>([])
   const [gpaResults, setGpaResults] = useState<GpaEstimate[]>([])
   const [gpaTargets, setGpaTargets] = useState<string[]>([])
-  const [stats, setStats] = useState<{
-    title: string; year: number; note: string
-    summary: Record<string, { count: number; min: number; p25: number; median: number; p75: number; max: number }>
-  } | null>(null)
+  const [stats, setStats] = useState<TransferStats | null>(null)
   const [result, setResult] = useState<{ profile: StudentProfile; current: Program; results: ComparisonResult[]; ranking: ComparisonResult[]; fetch_errors?: string[] } | null>(null)
   const [tab, setTab] = useState<Tab>('overview')
   const [loading, setLoading] = useState(false)
@@ -238,7 +243,7 @@ export default function App() {
     api.rules().then(setRules).catch(() => undefined)
     api.transferStats().then((data) => {
       setStats(data)
-      setGpaTargets(Object.keys(data.summary))
+      setGpaTargets(transferMajors(data))
     }).catch(() => undefined)
   }, [token])
 
@@ -265,7 +270,7 @@ export default function App() {
     api.rules().then(setRules).catch(() => undefined)
     api.transferStats().then((data) => {
       setStats(data)
-      setGpaTargets(Object.keys(data.summary))
+      setGpaTargets(transferMajors(data))
     }).catch(() => undefined)
   }, [])
 
@@ -435,7 +440,7 @@ export default function App() {
                 <li>自动识别<strong>你的专业和年级</strong>，无需手动挑选。</li>
                 <li>从教务系统读取<strong>全部专业</strong>的培养方案，先选学院再选专业。</li>
                 <li>用你的<strong>真实成绩单</strong>对比：必修课重合、需补修课程、学分缺口与课程替代。</li>
-                <li>按 2024 级公示名单查看绩点位次参考（仅历史参考，非录取概率）。</li>
+                <li>对照 2024 / 2025 两届公示名单查看绩点位次（仅历史参考，非录取概率）。</li>
               </ol>
               <p className="muted guide-note">验证码由你本人查看输入，本站不识别、不绕过。请遵守学校信息系统使用规定。</p>
             </section>
@@ -626,11 +631,12 @@ export default function App() {
               <>
                 <div className="gpa-header">
                   <div>
-                    <h3>2024 级转专业绩点参考</h3>
+                    <h3>2024 / 2025 级转专业绩点对照</h3>
                     <p className="muted">
-                      基于《2024级普教本科生专业二次选择拟转专业学生名单》（匿名化，{stats ? Object.keys(stats.summary).length : 0} 个目标专业）。
-                      输入你的累积绩点，查看你在历史名单中的位次。
-                      目前仅公布 2024 级名单，其他年级（含 2026 级）暂无对应数据，请仅作参考。
+                      并排对比 2024 级与 2025 级两届拟转专业公示名单（均已匿名化）：
+                      2024 级 {stats ? totalCount(stats.datasets['2024']) : 0} 条 / {stats ? Object.keys(stats.datasets['2024'].summary).length : 0} 个专业，
+                      2025 级 {stats ? totalCount(stats.datasets['2025']) : 0} 条 / {stats ? Object.keys(stats.datasets['2025'].summary).length : 0} 个专业。
+                      输入你的累积绩点，「我的位次」按 2025 级名单计算。
                     </p>
                   </div>
                   <div className="gpa-input-box">
@@ -639,28 +645,56 @@ export default function App() {
                   </div>
                 </div>
                 <div className="alert alert-warn-note">
-                  <strong>重要说明：</strong>原名单是“拟转专业公示名单”，不是最终录取名单，也不代表各专业招生计划。
-                  下方“位次”仅表示你的绩点在历史名单中的相对位置，<strong>不是录取概率</strong>；能否转成功还取决于名额、类别、面试/考核与当年政策。
+                  <strong>重要说明：</strong>两届名单都是“拟转专业公示名单”，不是最终录取名单，也不代表各专业招生计划。
+                  下方“位次”仅表示你的绩点在名单中的相对位置，<strong>不是录取概率</strong>；能否转成功还取决于名额、类别、面试/考核与当年政策。
                 </div>
                 <div className="table-wrap">
                   <table>
                     <thead>
-                      <tr><th>目标专业</th><th>名单人数</th><th>最低绩点</th><th>中位绩点</th><th>最高绩点</th><th>我的位次</th><th>低于我的比例</th><th>参考判断</th></tr>
+                      <tr>
+                        <th rowSpan={2}>目标专业</th>
+                        <th colSpan={3}>2024 级</th>
+                        <th colSpan={3}>2025 级</th>
+                        <th rowSpan={2}>中位变化</th>
+                        <th rowSpan={2}>我的位次（2025）</th>
+                        <th rowSpan={2}>参考判断</th>
+                      </tr>
+                      <tr>
+                        <th>人数</th><th>最低</th><th>中位</th>
+                        <th>人数</th><th>最低</th><th>中位</th>
+                      </tr>
                     </thead>
                     <tbody>
-                      {gpaResults.map((item) => (
-                        <tr key={item.major}>
-                          <td className="strong">{item.major}</td>
-                          <td>{item.count}</td><td>{item.min}</td><td>{item.median}</td><td>{item.max}</td>
-                          <td>第 {item.rank} / {item.count}</td>
-                          <td><div className="percent-cell"><span>{item.percentile}%</span><div className="percent-bar"><div style={{ width: `${item.percentile}%` }} /></div></div></td>
-                          <td><span className={`badge ${item.percentile >= 75 ? 'badge-good' : item.percentile >= 40 ? 'badge-warn' : 'badge-low'}`}>{item.level}</span></td>
-                        </tr>
-                      ))}
+                      {gpaResults.map((item) => {
+                        const prev = item.years['2024']
+                        const now = item.years['2025']
+                        const delta = item.median_delta
+                        return (
+                          <tr key={item.major}>
+                            <td className="strong">{item.major}</td>
+                            <td>{prev ? prev.count : '—'}</td>
+                            <td>{prev ? prev.min.toFixed(3) : '—'}</td>
+                            <td>{prev ? prev.median.toFixed(3) : '—'}</td>
+                            <td>{now ? now.count : '—'}</td>
+                            <td>{now ? now.min.toFixed(3) : '—'}</td>
+                            <td>{now ? now.median.toFixed(3) : '—'}</td>
+                            <td style={{ color: delta === null ? undefined : delta > 0 ? '#c0392b' : delta < 0 ? '#1e8449' : undefined }}>
+                              {delta === null ? '—' : delta > 0 ? `↑ ${delta.toFixed(3)}` : delta < 0 ? `↓ ${Math.abs(delta).toFixed(3)}` : '持平'}
+                            </td>
+                            <td>{now ? `第 ${now.rank} / ${now.count}（${now.percentile}%）` : '—'}</td>
+                            <td>{now
+                              ? <span className={`badge ${now.percentile >= 75 ? 'badge-good' : now.percentile >= 40 ? 'badge-warn' : 'badge-low'}`}>{now.level}</span>
+                              : '—'}</td>
+                          </tr>
+                        )
+                      })}
                     </tbody>
                   </table>
                 </div>
-                <p className="muted">数据已匿名化（不含姓名与完整学号）。原始 PDF 由项目维护者提供，名单统计口径与学校公示文件一致。</p>
+                <p className="muted">
+                  数据已匿名化（不含姓名与完整学号，记录顺序已打乱）。中位变化为正表示该专业门槛比上一年提高，为负表示降低；
+                  人数个位数的专业波动较大，仅供参考。
+                </p>
               </>
             )}
             {tab === 'source' && (

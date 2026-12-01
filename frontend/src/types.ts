@@ -41,8 +41,7 @@ export interface StudentProfile {
   completed: Course[]
 }
 
-export interface GpaEstimate {
-  major: string
+export interface GpaYearStats {
   count: number
   min: number
   median: number
@@ -51,6 +50,26 @@ export interface GpaEstimate {
   rank: number
   gap_to_min: number
   level: string
+}
+
+export interface GpaEstimate {
+  major: string
+  years: Record<string, GpaYearStats>
+  median_delta: number | null
+  count_delta: number | null
+}
+
+export interface TransferYearData {
+  title: string
+  year: number
+  note: string
+  summary: Record<string, { count: number; min: number; p25: number; median: number; p75: number; max: number }>
+}
+
+export interface TransferStats {
+  years: number[]
+  current: number
+  datasets: Record<string, TransferYearData>
 }
 
 export interface Rule {
