@@ -1,0 +1,2228 @@
+{
+  "title": "2025级普教本科生专业二次选择拟转专业学生名单",
+  "year": 2025,
+  "note": "匿名化统计：仅保留专业、类别、志愿与绩点；不含姓名和完整学号，记录顺序已打乱。名单为拟转专业公示名单，不等同于最终录取结果。",
+  "records": [
+    {
+      "from_major": "数字媒体艺术(数字影像)",
+      "to_major": "产品设计",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.796639
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.753543
+    },
+    {
+      "from_major": "人力资源管理",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.133913
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.010569
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.853097
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.929293
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.948544
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "数学与应用数学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.014019
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.033945
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "人文地理与城乡规划(空间智能技术)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.479675
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "人力资源管理",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 3.746018
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.447059
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.844248
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "税收学(智能税收创新班)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.838532
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "日语",
+      "category": "类别二",
+      "choice": "3",
+      "gpa": 3.370435
+    },
+    {
+      "from_major": "资产评估(评估师)",
+      "to_major": "审计学(信息系统审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.0512
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.881513
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "财务管理(智能财务)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.81453
+    },
+    {
+      "from_major": "大数据管理与应用",
+      "to_major": "数据科学与大数据技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.831707
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.79916
+    },
+    {
+      "from_major": "自然地理与资源环境(低碳经济)",
+      "to_major": "人工智能",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.53876
+    },
+    {
+      "from_major": "大数据管理与应用",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.088235
+    },
+    {
+      "from_major": "自然地理与资源环境(低碳经济)",
+      "to_major": "审计学(信息系统审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.997674
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.811111
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.01913
+    },
+    {
+      "from_major": "人文地理与城乡规划",
+      "to_major": "税收学(智能税收创新班)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.713821
+    },
+    {
+      "from_major": "广播电视编导",
+      "to_major": "行政管理",
+      "category": "类别二",
+      "choice": "3",
+      "gpa": 3.359829
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.942718
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "统计学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.689381
+    },
+    {
+      "from_major": "网络与新媒体(全媒体创新班)",
+      "to_major": "广播电视编导",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.432773
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.123423
+    },
+    {
+      "from_major": "投资学",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.991089
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.973171
+    },
+    {
+      "from_major": "金融科技",
+      "to_major": "计算机科学与技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.837391
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "金融科技",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.811966
+    },
+    {
+      "from_major": "创业管理",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.877311
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.883186
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.117143
+    },
+    {
+      "from_major": "数学与应用数学",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.464463
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.024444
+    },
+    {
+      "from_major": "大数据管理与应用",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.169106
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "供应链管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.618803
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "经济统计学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.727826
+    },
+    {
+      "from_major": "产品设计",
+      "to_major": "数字媒体艺术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.409402
+    },
+    {
+      "from_major": "劳动与社会保障(数智员工关系)",
+      "to_major": "经济统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.624762
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.79802
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "广告学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.411765
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "国际经济与贸易",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.62314
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.886325
+    },
+    {
+      "from_major": "物流管理(数智供应链)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.70087
+    },
+    {
+      "from_major": "保险学(养老金融)",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.852475
+    },
+    {
+      "from_major": "审计学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.872566
+    },
+    {
+      "from_major": "广播电视编导",
+      "to_major": "金融学(公司金融)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.782051
+    },
+    {
+      "from_major": "金融学(公司金融)",
+      "to_major": "创业管理",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 0.302062
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.865649
+    },
+    {
+      "from_major": "金融工程(FRM创新班)",
+      "to_major": "数据科学与大数据技术(智能计算)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.552174
+    },
+    {
+      "from_major": "文化产业管理(文旅融合创新班)",
+      "to_major": "经济统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.730894
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.036434
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.047748
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "软件工程",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.794215
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.105785
+    },
+    {
+      "from_major": "英语",
+      "to_major": "汉语言文学(创意写作)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.780672
+    },
+    {
+      "from_major": "文化产业管理(文旅融合创新班)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.6848
+    },
+    {
+      "from_major": "网络与新媒体",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.293701
+    },
+    {
+      "from_major": "自然地理与资源环境",
+      "to_major": "国际经济与贸易",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.459542
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "会计学(智能会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.236434
+    },
+    {
+      "from_major": "人才发展与管理(实验班)",
+      "to_major": "人力资源管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.584874
+    },
+    {
+      "from_major": "广告学",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.889256
+    },
+    {
+      "from_major": "文化产业管理(文旅融合创新班)",
+      "to_major": "税收学(智能税收创新班)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.650413
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.905128
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.66
+    },
+    {
+      "from_major": "创业管理",
+      "to_major": "计算机科学与技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.810092
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.8744
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.995041
+    },
+    {
+      "from_major": "大数据管理与应用",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.006723
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.941176
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "行政管理",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.576033
+    },
+    {
+      "from_major": "金融科技",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.825217
+    },
+    {
+      "from_major": "网络与新媒体",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.918898
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.982171
+    },
+    {
+      "from_major": "金融工程",
+      "to_major": "金融科技",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.29115
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.87907
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.695122
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "市场营销(数智营销)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.644538
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "经济统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.714286
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.984874
+    },
+    {
+      "from_major": "投资学",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.684112
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "统计学(创新班)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.814141
+    },
+    {
+      "from_major": "创业管理",
+      "to_major": "经济统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.2
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.731624
+    },
+    {
+      "from_major": "国际商务(国际企业理财)",
+      "to_major": "物流管理(数智供应链)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.534711
+    },
+    {
+      "from_major": "文化产业管理",
+      "to_major": "汉语言文学(商务文秘)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.912214
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.831707
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "审计学(智能审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.157576
+    },
+    {
+      "from_major": "物流管理(数智供应链)",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.568376
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "国际经济与贸易",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.714159
+    },
+    {
+      "from_major": "人文地理与城乡规划(空间智能技术)",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.879675
+    },
+    {
+      "from_major": "金融学",
+      "to_major": "会计学(智能会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.580374
+    },
+    {
+      "from_major": "保险学(养老金融)",
+      "to_major": "国际商务",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.405607
+    },
+    {
+      "from_major": "财政学",
+      "to_major": "法学(数字法治)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.672174
+    },
+    {
+      "from_major": "广告学",
+      "to_major": "汉语言文学(创意写作)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.087179
+    },
+    {
+      "from_major": "经济学",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.572566
+    },
+    {
+      "from_major": "人力资源管理",
+      "to_major": "法学(数字法治)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.742017
+    },
+    {
+      "from_major": "供应链管理",
+      "to_major": "数据科学与大数据技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.48018
+    },
+    {
+      "from_major": "物流管理(数智供应链)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.00531
+    },
+    {
+      "from_major": "国际经济与贸易",
+      "to_major": "数字经济",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.528037
+    },
+    {
+      "from_major": "英语",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.832174
+    },
+    {
+      "from_major": "网络与新媒体(全媒体创新班)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.85913
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "审计学(智能审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.766667
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "应用统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.729268
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.949587
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.880672
+    },
+    {
+      "from_major": "经济学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.99646
+    },
+    {
+      "from_major": "网络与新媒体",
+      "to_major": "财务管理(管理会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.852756
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.746903
+    },
+    {
+      "from_major": "国际经济与贸易",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.730435
+    },
+    {
+      "from_major": "人文地理与城乡规划",
+      "to_major": "数据科学与大数据技术(智能计算)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.6784
+    },
+    {
+      "from_major": "大数据管理与应用",
+      "to_major": "计算机科学与技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.778151
+    },
+    {
+      "from_major": "文化产业管理",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.120168
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "财务管理(管理会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.808264
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.805512
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.838739
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.926549
+    },
+    {
+      "from_major": "财务管理",
+      "to_major": "广播电视编导",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 2.67561
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "经济统计学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.727928
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.008264
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.043363
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "审计学(智能审计)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.42093
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "法学(数字法治)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.728926
+    },
+    {
+      "from_major": "劳动与社会保障(数智员工关系)",
+      "to_major": "应用统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.661468
+    },
+    {
+      "from_major": "新闻学(财经新闻)",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.786992
+    },
+    {
+      "from_major": "税收学",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.028455
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.746789
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.941985
+    },
+    {
+      "from_major": "网络与新媒体",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.868
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.164103
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.999115
+    },
+    {
+      "from_major": "投资学",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.128972
+    },
+    {
+      "from_major": "汉语言文学(商务文秘)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.890598
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "劳动与社会保障(数智员工关系)",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 3.482645
+    },
+    {
+      "from_major": "人文地理与城乡规划(空间智能技术)",
+      "to_major": "市场营销(数智营销)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.270866
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.487156
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.093694
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "财务管理(管理会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.785714
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "财务管理(管理会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.880916
+    },
+    {
+      "from_major": "人文地理与城乡规划",
+      "to_major": "文化产业管理(文旅融合创新班)",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 3.306612
+    },
+    {
+      "from_major": "自然地理与资源环境",
+      "to_major": "人工智能",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.526718
+    },
+    {
+      "from_major": "英语(湾区智融语言服务创新班)",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.705405
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.525688
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "资产评估(评估师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.931933
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "审计学(智能审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.018584
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.1
+    },
+    {
+      "from_major": "人才发展与管理(实验班)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.876423
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.900826
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "审计学(信息系统审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.888034
+    },
+    {
+      "from_major": "日语",
+      "to_major": "软件工程",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.9208
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "财务管理(智能财务)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.8744
+    },
+    {
+      "from_major": "网络与新媒体(全媒体创新班)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.847934
+    },
+    {
+      "from_major": "广告学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.222222
+    },
+    {
+      "from_major": "日语",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.0976
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.17265
+    },
+    {
+      "from_major": "广播电视编导",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.852941
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "财务管理(智能财务)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.884
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.906061
+    },
+    {
+      "from_major": "新闻学(政法新闻)",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.0
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "人力资源管理",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.482927
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.065854
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "审计学(信息系统审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.833945
+    },
+    {
+      "from_major": "新闻学(政法新闻)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.0184
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "人工智能",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.651402
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.830081
+    },
+    {
+      "from_major": "数字经济",
+      "to_major": "数学与应用数学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.370732
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.93719
+    },
+    {
+      "from_major": "新闻学(政法新闻)",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.857724
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "法学(数字法治)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.076471
+    },
+    {
+      "from_major": "人才发展与管理(实验班)",
+      "to_major": "审计学(智能审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.080315
+    },
+    {
+      "from_major": "日语",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.7304
+    },
+    {
+      "from_major": "经济统计学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.935652
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.122018
+    },
+    {
+      "from_major": "人文地理与城乡规划(空间智能技术)",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.977165
+    },
+    {
+      "from_major": "网络与新媒体",
+      "to_major": "汉语言文学(创意写作)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.786466
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.087611
+    },
+    {
+      "from_major": "资产评估(评估师)",
+      "to_major": "统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.645133
+    },
+    {
+      "from_major": "文化产业管理",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.9392
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "人力资源管理",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.634234
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "保险学(养老金融)",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 3.365487
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "数据科学与大数据技术",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.994488
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.70708
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.989908
+    },
+    {
+      "from_major": "汉语言文学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.000901
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.48374
+    },
+    {
+      "from_major": "保险学(养老金融)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.79901
+    },
+    {
+      "from_major": "经济学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.837168
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "财务管理(管理会计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.897297
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.013223
+    },
+    {
+      "from_major": "人文地理与城乡规划(空间智能技术)",
+      "to_major": "数学与应用数学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.862205
+    },
+    {
+      "from_major": "人文地理与城乡规划",
+      "to_major": "数据科学与大数据技术",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.4464
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "市场营销(数智营销)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.2856
+    },
+    {
+      "from_major": "日语",
+      "to_major": "市场营销(数智营销)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 2.717054
+    },
+    {
+      "from_major": "广告学",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.0
+    },
+    {
+      "from_major": "财政学",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.80991
+    },
+    {
+      "from_major": "审计学",
+      "to_major": "广告学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.566667
+    },
+    {
+      "from_major": "金融科技",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.804202
+    },
+    {
+      "from_major": "日语",
+      "to_major": "社会工作",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 2.712414
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "财政学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.746341
+    },
+    {
+      "from_major": "国际经济与贸易",
+      "to_major": "法学(数字法治)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.464865
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "财务管理(智能财务)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.127731
+    },
+    {
+      "from_major": "网络与新媒体(全媒体创新班)",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.980672
+    },
+    {
+      "from_major": "自然地理与资源环境(低碳经济)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.993798
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.749573
+    },
+    {
+      "from_major": "工商管理",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.834286
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.072174
+    },
+    {
+      "from_major": "人力资源管理",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.711765
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.881818
+    },
+    {
+      "from_major": "城市管理(智慧城市治理创新班)",
+      "to_major": "人文地理与城乡规划(空间智能技术)",
+      "category": "类别二",
+      "choice": "3",
+      "gpa": 3.3736
+    },
+    {
+      "from_major": "电子商务(大数据决策分析)",
+      "to_major": "大数据管理与应用",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.708943
+    },
+    {
+      "from_major": "金融科技",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.051304
+    },
+    {
+      "from_major": "自然地理与资源环境",
+      "to_major": "供应链管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.621374
+    },
+    {
+      "from_major": "大数据管理与应用(数据治理)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.705882
+    },
+    {
+      "from_major": "经济学",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.9
+    },
+    {
+      "from_major": "旅游管理(数字文旅投资与运营)",
+      "to_major": "审计学(信息系统审计)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.789076
+    },
+    {
+      "from_major": "旅游管理(数字文旅投资与运营)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.029752
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.952066
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.005714
+    },
+    {
+      "from_major": "酒店管理(数智化运营)",
+      "to_major": "投资学",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.671795
+    },
+    {
+      "from_major": "行政管理",
+      "to_major": "数学与应用数学",
+      "category": "类别二",
+      "choice": "2",
+      "gpa": 3.442056
+    },
+    {
+      "from_major": "汉语言文学(商务文秘)",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.974336
+    },
+    {
+      "from_major": "会展经济与管理(数字会展与创意策划)",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.869919
+    },
+    {
+      "from_major": "国际商务",
+      "to_major": "经济学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.793684
+    },
+    {
+      "from_major": "文化产业管理(文旅融合创新班)",
+      "to_major": "人工智能",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.817829
+    },
+    {
+      "from_major": "自然地理与资源环境",
+      "to_major": "国际经济与贸易",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.425954
+    },
+    {
+      "from_major": "社会工作",
+      "to_major": "法学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.915385
+    },
+    {
+      "from_major": "会计学",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.092793
+    },
+    {
+      "from_major": "市场营销(数智营销)",
+      "to_major": "软件工程",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.80099
+    },
+    {
+      "from_major": "新闻学(政法新闻)",
+      "to_major": "汉语言文学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.171901
+    },
+    {
+      "from_major": "日语",
+      "to_major": "市场营销(数智营销)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.096899
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.963025
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.945872
+    },
+    {
+      "from_major": "人文地理与城乡规划",
+      "to_major": "税收学(智能税收创新班)",
+      "category": "类别一",
+      "choice": "2",
+      "gpa": 3.73252
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "财务管理(智能财务)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.717886
+    },
+    {
+      "from_major": "日语",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.912782
+    },
+    {
+      "from_major": "日语",
+      "to_major": "财务管理",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.924031
+    },
+    {
+      "from_major": "物流管理(数智供应链)",
+      "to_major": "金融学",
+      "category": "类别一",
+      "choice": "3",
+      "gpa": 3.576068
+    },
+    {
+      "from_major": "工商管理(创新班)",
+      "to_major": "电子商务(大数据决策分析)",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.783486
+    },
+    {
+      "from_major": "资产评估",
+      "to_major": "税收学(税务师)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.836752
+    },
+    {
+      "from_major": "软件工程",
+      "to_major": "社会工作",
+      "category": "类别二",
+      "choice": "1",
+      "gpa": 3.249618
+    },
+    {
+      "from_major": "创业管理",
+      "to_major": "经济统计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.137391
+    },
+    {
+      "from_major": "翻译",
+      "to_major": "英语",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.893496
+    },
+    {
+      "from_major": "广告学",
+      "to_major": "审计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.966116
+    },
+    {
+      "from_major": "城市管理(城市数字治理)",
+      "to_major": "计算机科学与技术(实验区)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.755462
+    },
+    {
+      "from_major": "国际经济与贸易",
+      "to_major": "税收学(智能税收创新班)",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.721739
+    },
+    {
+      "from_major": "跨境电子商务",
+      "to_major": "会计学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 4.190244
+    },
+    {
+      "from_major": "土地资源管理(智慧国土与空间规划)",
+      "to_major": "税收学",
+      "category": "类别一",
+      "choice": "1",
+      "gpa": 3.9136
+    }
+  ],
+  "summary": {
+    "产品设计": {
+      "count": 1,
+      "min": 3.7966,
+      "p25": 3.7966,
+      "median": 3.7966,
+      "p75": 3.7966,
+      "max": 3.7966
+    },
+    "经济学": {
+      "count": 6,
+      "min": 3.7468,
+      "p25": 3.7468,
+      "median": 3.8378,
+      "p75": 3.9008,
+      "max": 3.9293
+    },
+    "法学": {
+      "count": 25,
+      "min": 3.8317,
+      "p25": 3.8726,
+      "median": 3.9427,
+      "p75": 4.0184,
+      "max": 4.2222
+    },
+    "税收学": {
+      "count": 10,
+      "min": 3.8442,
+      "p25": 3.8525,
+      "median": 3.9094,
+      "p75": 3.9911,
+      "max": 4.0106
+    },
+    "税收学(税务师)": {
+      "count": 10,
+      "min": 3.7992,
+      "p25": 3.8111,
+      "median": 3.8661,
+      "p75": 3.9772,
+      "max": 4.1234
+    },
+    "审计学": {
+      "count": 10,
+      "min": 3.8797,
+      "p25": 3.9,
+      "median": 3.9864,
+      "p75": 4.0339,
+      "max": 4.129
+    },
+    "数学与应用数学": {
+      "count": 4,
+      "min": 3.3707,
+      "p25": 3.3707,
+      "median": 3.6521,
+      "p75": 4.014,
+      "max": 4.014
+    },
+    "人文地理与城乡规划(空间智能技术)": {
+      "count": 2,
+      "min": 3.3736,
+      "p25": 3.3736,
+      "median": 3.4266,
+      "p75": 3.4797,
+      "max": 3.4797
+    },
+    "人力资源管理": {
+      "count": 4,
+      "min": 3.4829,
+      "p25": 3.4829,
+      "median": 3.6096,
+      "p75": 3.746,
+      "max": 3.746
+    },
+    "计算机科学与技术(实验区)": {
+      "count": 21,
+      "min": 3.4471,
+      "p25": 3.7009,
+      "median": 3.799,
+      "p75": 4.0244,
+      "max": 4.2937
+    },
+    "税收学(智能税收创新班)": {
+      "count": 5,
+      "min": 3.6504,
+      "p25": 3.6504,
+      "median": 3.7217,
+      "p75": 3.7325,
+      "max": 3.8385
+    },
+    "日语": {
+      "count": 1,
+      "min": 3.3704,
+      "p25": 3.3704,
+      "median": 3.3704,
+      "p75": 3.3704,
+      "max": 3.3704
+    },
+    "审计学(信息系统审计)": {
+      "count": 5,
+      "min": 3.7891,
+      "p25": 3.7891,
+      "median": 3.888,
+      "p75": 3.9977,
+      "max": 4.0512
+    },
+    "英语": {
+      "count": 6,
+      "min": 3.8807,
+      "p25": 3.8807,
+      "median": 3.9031,
+      "p75": 3.9412,
+      "max": 3.9849
+    },
+    "财务管理(智能财务)": {
+      "count": 5,
+      "min": 3.7179,
+      "p25": 3.7179,
+      "median": 3.8744,
+      "p75": 3.884,
+      "max": 4.1277
+    },
+    "数据科学与大数据技术": {
+      "count": 4,
+      "min": 3.4464,
+      "p25": 3.4464,
+      "median": 3.6559,
+      "p75": 3.9945,
+      "max": 3.9945
+    },
+    "人工智能": {
+      "count": 4,
+      "min": 3.5267,
+      "p25": 3.5267,
+      "median": 3.5951,
+      "p75": 3.8178,
+      "max": 3.8178
+    },
+    "行政管理": {
+      "count": 2,
+      "min": 3.3598,
+      "p25": 3.3598,
+      "median": 3.4679,
+      "p75": 3.576,
+      "max": 3.576
+    },
+    "统计学": {
+      "count": 2,
+      "min": 3.6451,
+      "p25": 3.6451,
+      "median": 3.6673,
+      "p75": 3.6894,
+      "max": 3.6894
+    },
+    "广播电视编导": {
+      "count": 2,
+      "min": 2.6756,
+      "p25": 2.6756,
+      "median": 3.0542,
+      "p75": 3.4328,
+      "max": 3.4328
+    },
+    "财务管理": {
+      "count": 10,
+      "min": 3.924,
+      "p25": 3.9372,
+      "median": 3.9861,
+      "p75": 4.0659,
+      "max": 4.1
+    },
+    "计算机科学与技术": {
+      "count": 3,
+      "min": 3.7782,
+      "p25": 3.7782,
+      "median": 3.8101,
+      "p75": 3.8374,
+      "max": 3.8374
+    },
+    "金融科技": {
+      "count": 2,
+      "min": 3.2912,
+      "p25": 3.2912,
+      "median": 3.5516,
+      "p75": 3.812,
+      "max": 3.812
+    },
+    "会计学": {
+      "count": 20,
+      "min": 3.5726,
+      "p25": 3.868,
+      "median": 3.9919,
+      "p75": 4.1171,
+      "max": 4.1902
+    },
+    "供应链管理": {
+      "count": 2,
+      "min": 3.6188,
+      "p25": 3.6188,
+      "median": 3.6201,
+      "p75": 3.6214,
+      "max": 3.6214
+    },
+    "经济统计学": {
+      "count": 7,
+      "min": 3.6248,
+      "p25": 3.6248,
+      "median": 3.7279,
+      "p75": 4.1374,
+      "max": 4.2
+    },
+    "数字媒体艺术": {
+      "count": 1,
+      "min": 3.4094,
+      "p25": 3.4094,
+      "median": 3.4094,
+      "p75": 3.4094,
+      "max": 3.4094
+    },
+    "广告学": {
+      "count": 2,
+      "min": 3.4118,
+      "p25": 3.4118,
+      "median": 3.4892,
+      "p75": 3.5667,
+      "max": 3.5667
+    },
+    "国际经济与贸易": {
+      "count": 4,
+      "min": 3.426,
+      "p25": 3.426,
+      "median": 3.5413,
+      "p75": 3.7142,
+      "max": 3.7142
+    },
+    "金融学(公司金融)": {
+      "count": 1,
+      "min": 3.7821,
+      "p25": 3.7821,
+      "median": 3.7821,
+      "p75": 3.7821,
+      "max": 3.7821
+    },
+    "创业管理": {
+      "count": 1,
+      "min": 0.3021,
+      "p25": 0.3021,
+      "median": 0.3021,
+      "p75": 0.3021,
+      "max": 0.3021
+    },
+    "金融学": {
+      "count": 10,
+      "min": 3.4872,
+      "p25": 3.5761,
+      "median": 3.7003,
+      "p75": 3.7118,
+      "max": 3.9521
+    },
+    "数据科学与大数据技术(智能计算)": {
+      "count": 2,
+      "min": 3.5522,
+      "p25": 3.5522,
+      "median": 3.6153,
+      "p75": 3.6784,
+      "max": 3.6784
+    },
+    "软件工程": {
+      "count": 3,
+      "min": 3.7942,
+      "p25": 3.7942,
+      "median": 3.801,
+      "p75": 3.9208,
+      "max": 3.9208
+    },
+    "汉语言文学(创意写作)": {
+      "count": 3,
+      "min": 3.7807,
+      "p25": 3.7807,
+      "median": 3.7865,
+      "p75": 4.0872,
+      "max": 4.0872
+    },
+    "会计学(智能会计)": {
+      "count": 2,
+      "min": 3.5804,
+      "p25": 3.5804,
+      "median": 3.9084,
+      "p75": 4.2364,
+      "max": 4.2364
+    },
+    "汉语言文学": {
+      "count": 9,
+      "min": 3.7304,
+      "p25": 3.787,
+      "median": 3.8893,
+      "p75": 4.0,
+      "max": 4.1719
+    },
+    "市场营销(数智营销)": {
+      "count": 5,
+      "min": 2.7171,
+      "p25": 2.7171,
+      "median": 3.2709,
+      "p75": 3.2856,
+      "max": 3.6445
+    },
+    "统计学(创新班)": {
+      "count": 1,
+      "min": 3.8141,
+      "p25": 3.8141,
+      "median": 3.8141,
+      "p75": 3.8141,
+      "max": 3.8141
+    },
+    "物流管理(数智供应链)": {
+      "count": 1,
+      "min": 3.5347,
+      "p25": 3.5347,
+      "median": 3.5347,
+      "p75": 3.5347,
+      "max": 3.5347
+    },
+    "汉语言文学(商务文秘)": {
+      "count": 1,
+      "min": 3.9122,
+      "p25": 3.9122,
+      "median": 3.9122,
+      "p75": 3.9122,
+      "max": 3.9122
+    },
+    "审计学(智能审计)": {
+      "count": 5,
+      "min": 3.4209,
+      "p25": 3.4209,
+      "median": 4.0186,
+      "p75": 4.0803,
+      "max": 4.1576
+    },
+    "财政学": {
+      "count": 6,
+      "min": 3.5257,
+      "p25": 3.5257,
+      "median": 3.7384,
+      "p75": 3.7469,
+      "max": 4.1641
+    },
+    "国际商务": {
+      "count": 1,
+      "min": 3.4056,
+      "p25": 3.4056,
+      "median": 3.4056,
+      "p75": 3.4056,
+      "max": 3.4056
+    },
+    "法学(数字法治)": {
+      "count": 5,
+      "min": 3.4649,
+      "p25": 3.4649,
+      "median": 3.7289,
+      "p75": 3.742,
+      "max": 4.0765
+    },
+    "数字经济": {
+      "count": 1,
+      "min": 3.528,
+      "p25": 3.528,
+      "median": 3.528,
+      "p75": 3.528,
+      "max": 3.528
+    },
+    "应用统计学": {
+      "count": 2,
+      "min": 3.6615,
+      "p25": 3.6615,
+      "median": 3.6954,
+      "p75": 3.7293,
+      "max": 3.7293
+    },
+    "财务管理(管理会计)": {
+      "count": 5,
+      "min": 3.7857,
+      "p25": 3.7857,
+      "median": 3.8528,
+      "p75": 3.8809,
+      "max": 3.8973
+    },
+    "劳动与社会保障(数智员工关系)": {
+      "count": 1,
+      "min": 3.4826,
+      "p25": 3.4826,
+      "median": 3.4826,
+      "p75": 3.4826,
+      "max": 3.4826
+    },
+    "文化产业管理(文旅融合创新班)": {
+      "count": 1,
+      "min": 3.3066,
+      "p25": 3.3066,
+      "median": 3.3066,
+      "p75": 3.3066,
+      "max": 3.3066
+    },
+    "资产评估(评估师)": {
+      "count": 1,
+      "min": 3.9319,
+      "p25": 3.9319,
+      "median": 3.9319,
+      "p75": 3.9319,
+      "max": 3.9319
+    },
+    "保险学(养老金融)": {
+      "count": 1,
+      "min": 3.3655,
+      "p25": 3.3655,
+      "median": 3.3655,
+      "p75": 3.3655,
+      "max": 3.3655
+    },
+    "社会工作": {
+      "count": 2,
+      "min": 2.7124,
+      "p25": 2.7124,
+      "median": 2.981,
+      "p75": 3.2496,
+      "max": 3.2496
+    },
+    "大数据管理与应用": {
+      "count": 1,
+      "min": 3.7089,
+      "p25": 3.7089,
+      "median": 3.7089,
+      "p75": 3.7089,
+      "max": 3.7089
+    },
+    "投资学": {
+      "count": 1,
+      "min": 3.6718,
+      "p25": 3.6718,
+      "median": 3.6718,
+      "p75": 3.6718,
+      "max": 3.6718
+    },
+    "电子商务(大数据决策分析)": {
+      "count": 1,
+      "min": 3.7835,
+      "p25": 3.7835,
+      "median": 3.7835,
+      "p75": 3.7835,
+      "max": 3.7835
+    }
+  }
+}

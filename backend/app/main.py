@@ -286,48 +286,63 @@ def rules():
     return _rules()
 
 
+TRANSFER_YEARS = (2024, 2025)
+TRANSFER_CURRENT = 2025
+
+
+def _transfer_dataset(year: int) -> dict:
+    return _load_json(f"transfer_gpa_{year}.json")
+
+
 @app.get("/api/transfer-stats")
 def transfer_stats():
-    """Anonymised 2024 transfer-list data for GPA reference."""
-    return _load_json("transfer_gpa_2024.json")
+    """Anonymised transfer-list data of every published year."""
+    return {
+        "years": list(TRANSFER_YEARS),
+        "current": TRANSFER_CURRENT,
+        "datasets": {str(year): _transfer_dataset(year) for year in TRANSFER_YEARS},
+    }
 
 
 @app.post("/api/gpa-estimate")
 def gpa_estimate(payload: GpaEstimateRequest):
-    """Compare a student's GPA against the 2024 transfer list, per major.
+    """Compare a student's GPA against each year's transfer list, per major.
 
     The result is a *percentile reference*, not an admission probability.
     """
     import bisect
     import statistics
 
-    dataset = _load_json("transfer_gpa_2024.json")
-    records = dataset["records"]
-    by_major: dict[str, list[float]] = {}
-    for record in records:
-        by_major.setdefault(record["to_major"], []).append(record["gpa"])
+    buckets: dict[int, dict[str, list[float]]] = {}
+    for year in TRANSFER_YEARS:
+        per_major: dict[str, list[float]] = {}
+        for record in _transfer_dataset(year)["records"]:
+            per_major.setdefault(record["to_major"], []).append(record["gpa"])
+        buckets[year] = per_major
 
-    names = payload.target_majors or list(by_major)
+    names = payload.target_majors or sorted(
+        {name for per_major in buckets.values() for name in per_major}
+    )
     output = []
     for name in names:
-        values = sorted(by_major.get(name, []))
-        if not values:
-            continue
-        below = bisect.bisect_right(values, payload.gpa)
-        percentile = round(below / len(values) * 100, 1)
-        minimum, maximum = values[0], values[-1]
-        median = statistics.median(values)
-        if payload.gpa >= maximum:
-            level = "很有优势"
-        elif payload.gpa >= median:
-            level = "较有把握"
-        elif payload.gpa >= minimum:
-            level = "有机会，接近往年区间下沿"
-        else:
-            level = "低于往年名单最低绩点"
-        output.append(
-            {
-                "major": name,
+        per_year = {}
+        for year in TRANSFER_YEARS:
+            values = sorted(buckets[year].get(name, []))
+            if not values:
+                continue
+            below = bisect.bisect_right(values, payload.gpa)
+            percentile = round(below / len(values) * 100, 1)
+            minimum, maximum = values[0], values[-1]
+            median = statistics.median(values)
+            if payload.gpa >= maximum:
+                level = "很有优势"
+            elif payload.gpa >= median:
+                level = "较有把握"
+            elif payload.gpa >= minimum:
+                level = "有机会，接近往年区间下沿"
+            else:
+                level = "低于往年名单最低绩点"
+            per_year[str(year)] = {
                 "count": len(values),
                 "min": round(minimum, 4),
                 "median": round(median, 4),
@@ -337,9 +352,39 @@ def gpa_estimate(payload: GpaEstimateRequest):
                 "gap_to_min": round(payload.gpa - minimum, 4),
                 "level": level,
             }
+        if not per_year:
+            continue
+
+        previous = per_year.get(str(TRANSFER_YEARS[0]))
+        latest = per_year.get(str(TRANSFER_YEARS[-1]))
+        median_delta = None
+        count_delta = None
+        if previous and latest:
+            median_delta = round(latest["median"] - previous["median"], 4)
+            count_delta = latest["count"] - previous["count"]
+
+        output.append(
+            {
+                "major": name,
+                "years": per_year,
+                "median_delta": median_delta,
+                "count_delta": count_delta,
+            }
         )
-    output.sort(key=lambda item: (-item["percentile"], item["major"]))
-    return {"gpa": payload.gpa, "note": dataset["note"], "items": output}
+
+    output.sort(
+        key=lambda item: (
+            -item["years"].get(str(TRANSFER_CURRENT), {}).get("percentile", -1),
+            item["major"],
+        )
+    )
+    return {
+        "gpa": payload.gpa,
+        "years": list(TRANSFER_YEARS),
+        "current": TRANSFER_CURRENT,
+        "note": _transfer_dataset(TRANSFER_CURRENT)["note"],
+        "items": output,
+    }
 
 
 class CaptchaRequest(BaseModel):
